@@ -1,0 +1,36 @@
+{
+  "name": "SLD Allies and Enemies of Eternia Foil Bonus",
+  "code": "sld-bonus-allies-and-enemies-of-eternia-foil",
+  "languages": [
+    "en",
+    "it",
+    "jp",
+    "sp"
+  ],
+  "set_code": "sld",
+  "set_name": "Secret Lair Drop",
+  "boosters": [
+    {
+      "sheets": {
+        "bonus": 1
+      },
+      "weight": 1,
+      "sheet_order": [
+        "bonus"
+      ]
+    }
+  ],
+  "sheets": {
+    "bonus": {
+      "total_weight": 3,
+      "cards": {
+        "sld:7184:foil": 1,
+        "sld:7185:foil": 1,
+        "sld:7186:foil": 1
+      }
+    }
+  },
+  "source_set_codes": [
+    "sld"
+  ]
+}

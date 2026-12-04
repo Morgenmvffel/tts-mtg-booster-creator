@@ -1680,6 +1680,14 @@
     "code": "sld-bonus-alien-auroras"
   },
   {
+    "name": "SLD Allies and Enemies of Eternia Bonus",
+    "code": "sld-bonus-allies-and-enemies-of-eternia"
+  },
+  {
+    "name": "SLD Allies and Enemies of Eternia Foil Bonus",
+    "code": "sld-bonus-allies-and-enemies-of-eternia-foil"
+  },
+  {
     "name": "SLD Animar and Friends Bonus",
     "code": "sld-bonus-animar-and-friends"
   },
@@ -2168,6 +2176,10 @@
     "code": "sld-bonus-now-on-vhs"
   },
   {
+    "name": "SLD The Oddlands Bonus",
+    "code": "sld-bonus-oddlands"
+  },
+  {
     "name": "SLD Oishii Tokens Bonus",
     "code": "sld-bonus-oishii-tokens"
   },
@@ -2258,6 +2270,10 @@
   {
     "name": "SLD Saturday Morning DandD Foil Drop Bonus",
     "code": "sld-bonus-saturday-morning-dandd-foil-drop"
+  },
+  {
+    "name": "SLD Secret Gallery Atlanta Bonus",
+    "code": "sld-bonus-secret-gallery-atlanta"
   },
   {
     "name": "SLD Secret Lair High Class of 87 Bonus",
