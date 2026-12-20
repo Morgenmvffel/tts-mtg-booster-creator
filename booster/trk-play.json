@@ -910,7 +910,7 @@
       }
     },
     "foil": {
-      "total_weight": 5050,
+      "total_weight": 5075,
       "cards": {
         "trk:100:foil": 16,
         "trk:101:foil": 16,
@@ -1133,7 +1133,12 @@
         "trk:306:foil": 4,
         "trk:30:foil": 4,
         "trk:31:foil": 32,
+        "trk:327:foil": 5,
+        "trk:328:foil": 5,
+        "trk:329:foil": 5,
         "trk:32:foil": 16,
+        "trk:330:foil": 5,
+        "trk:331:foil": 5,
         "trk:332:foil": 2,
         "trk:333:foil": 2,
         "trk:334:foil": 2,
